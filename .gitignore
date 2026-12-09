@@ -1,0 +1,34 @@
+# Arquivos compilados do Java
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Pastas de saída (Eclipse, Maven e Gradle)
+bin/
+target/
+build/
+.gradle/
+
+# Arquivos e pastas específicos do Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
